@@ -9,11 +9,18 @@ Administrador de imóveis em Vinhedo/SP e cientista da computação. Desde 2016 
 
 ## 🚀 Projetos em destaque
 
-### [🏢 mcp-imobiliarias](https://github.com/danielsdian/mcp-imobiliarias)
+### 🏢 Conectores MCP para imobiliárias
 
-Conectores [MCP](https://modelcontextprotocol.io) que dão ao Claude acesso aos sistemas de uma imobiliária: **ERP Superlógica** (contratos, imóveis, cobranças, repasses e financeiro), **Google Contatos** e **WhatsApp**. A leitura mascara dados pessoais (LGPD) antes de chegarem ao modelo, e a escrita vem desligada por padrão, sempre com prévia, confirmação e auditoria.
+Conectores [MCP](https://modelcontextprotocol.io) que dão ao Claude acesso aos sistemas de uma imobiliária. Cada um vive no próprio repositório, com releases, imagens Docker e extensão `.mcpb` próprias. A leitura mascara dados pessoais (LGPD) antes de chegarem ao modelo, e a escrita, onde existe, vem desligada por padrão, sempre com prévia, confirmação e auditoria.
 
-[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18159/badge)](https://www.bestpractices.dev/projects/18159) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/danielsdian/mcp-imobiliarias/badge)](https://scorecard.dev/viewer/?uri=github.com/danielsdian/mcp-imobiliarias) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+| Repositório | O que faz | Selos |
+| :---- | :---- | :---- |
+| [mcp-superlogica-imobiliarias](https://github.com/danielsdian/mcp-superlogica-imobiliarias) | **ERP Superlógica**: contratos, imóveis, cobranças, repasses e financeiro. Também publica o núcleo comum [`@danielsdian/mcp-core`](https://www.npmjs.com/package/@danielsdian/mcp-core) | [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18159/badge)](https://www.bestpractices.dev/projects/18159) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/danielsdian/mcp-superlogica-imobiliarias/badge)](https://scorecard.dev/viewer/?uri=github.com/danielsdian/mcp-superlogica-imobiliarias) |
+| [mcp-whatsapp](https://github.com/danielsdian/mcp-whatsapp) | **WhatsApp**, somente leitura: conversas, buscas, pendências e rascunhos de resposta | [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/danielsdian/mcp-whatsapp/badge)](https://scorecard.dev/viewer/?uri=github.com/danielsdian/mcp-whatsapp) |
+| [mcp-google-contatos](https://github.com/danielsdian/mcp-google-contatos) | **Google Contatos**: busca na agenda e compara com o cadastro do ERP | [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/danielsdian/mcp-google-contatos/badge)](https://scorecard.dev/viewer/?uri=github.com/danielsdian/mcp-google-contatos) |
+| [mcp-scaza](https://github.com/danielsdian/mcp-scaza) | **Scaza**: débitos e contas de consumo dos imóveis (água, energia, IPTU, condomínio) | [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/danielsdian/mcp-scaza/badge)](https://scorecard.dev/viewer/?uri=github.com/danielsdian/mcp-scaza) |
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
 ### [🌈 ColorfulAndConcise](https://github.com/danielsdian/ColorfulAndConcise)
 
@@ -32,7 +39,7 @@ Suíte de personalização para [AIOStreams](https://github.com/Viren070/AIOStre
 
 Real estate manager in Vinhedo, Brazil, and computer scientist. Since 2016 I have run property and rental management at **Sterzeck Imóveis**, using automation and AI integrations to take repetitive work off the table. Previously in Software Quality at IBM (2011–2014) and WMS implementation at SSI Schäfer. B.Sc. in Computer Science, MBA in Project Management (FGV).
 
-- **[mcp-imobiliarias](https://github.com/danielsdian/mcp-imobiliarias):** MCP servers that give Claude LGPD-masked access to a Brazilian real-estate agency's ERP (Superlógica), Google Contacts and WhatsApp, with writes off by default and human-approved.
+- **MCP connectors for real-estate agencies:** servers that give Claude LGPD-masked access to the Superlógica ERP ([mcp-superlogica-imobiliarias](https://github.com/danielsdian/mcp-superlogica-imobiliarias)), WhatsApp ([mcp-whatsapp](https://github.com/danielsdian/mcp-whatsapp), read-only), Google Contacts ([mcp-google-contatos](https://github.com/danielsdian/mcp-google-contatos)) and Scaza utility bills ([mcp-scaza](https://github.com/danielsdian/mcp-scaza)), with writes off by default and human-approved.
 - **[ColorfulAndConcise](https://github.com/danielsdian/ColorfulAndConcise):** AIOStreams formatters (EN/PT-BR), Brazilian Portuguese release-group rankings, CSS skins and mpv configs.
 
 </details>
