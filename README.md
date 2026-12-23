@@ -28,6 +28,13 @@ Suíte de personalização para [AIOStreams](https://github.com/Viren070/AIOStre
 
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18074/badge)](https://www.bestpractices.dev/projects/18074) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/danielsdian/ColorfulAndConcise/badge)](https://scorecard.dev/viewer/?uri=github.com/danielsdian/ColorfulAndConcise) ![JSON](https://img.shields.io/badge/JSON-000000?logo=json&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white) ![Lua](https://img.shields.io/badge/Lua-2C2D72?logo=lua&logoColor=white) ![mpv](https://img.shields.io/badge/mpv-691F69?logo=mpv&logoColor=white)
 
+## 📊 Contribuições em 3D
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg">
+  <img alt="Gráfico 3D das contribuições de danielsdian no GitHub" src="./profile-3d-contrib/profile-green-animate.svg">
+</picture>
+
 ## 🛠️ Ferramentas do dia a dia
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white) ![Microsoft 365](https://img.shields.io/badge/Microsoft_365-0078D4) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC)
