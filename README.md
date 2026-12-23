@@ -1,11 +1,13 @@
 # Olá, eu sou o Daniel 👋
 
-Administrador de imóveis em Vinhedo/SP e cientista da computação. Desde 2016 cuido da administração patrimonial e das locações na **Sterzeck Imóveis**, e uso tecnologia para tirar o trabalho repetitivo do caminho: automação, integrações e, mais recentemente, conectores de IA para o dia a dia de uma imobiliária.
+Sócio e Administrador de Negócios Imobiliários em Vinhedo/SP e cientista da computação. Desde 2016 cuido da administração patrimonial e das locações na **Sterzeck Imóveis**, e uso tecnologia para tirar o trabalho repetitivo do caminho: automação, integrações e, mais recentemente, conectores de IA para o dia a dia de uma imobiliária.
 
 - 🏢 Administração de locações, finanças e TI corporativa na Sterzeck Imóveis
 - 🧪 Antes: Qualidade de Software na IBM (2011–2014) e implantação de WMS na SSI Schäfer
-- 🎓 Bacharel em Ciência da Computação e MBA em Gestão de Projetos (FGV)
+- 🎓 Bacharel em Ciência da Computação (Universidade Paulista), Tecnólogo em Gestão de Negócios Imobiliários (Universidade Anhembi Morumbi), especialização em Direito Imobiliário (Universidade Paulista) e MBA Executivo em Gestão de Projetos (FGV)
+- 📜 Certificações: Discovering Bank Account Administration e Overview of Financials in SAP S/4HANA (Record of Achievement), Power BI: Formação Básica, Fing IT Professional e Duolingo English Fluency: Expert (Estimated)
 - 🌎 Português e inglês
+- 🔗 [LinkedIn](https://www.linkedin.com/in/danielsdian)
 
 ## 🚀 Projetos em destaque
 
@@ -44,12 +46,14 @@ Suíte de personalização para [AIOStreams](https://github.com/Viren070/AIOStre
 <details>
 <summary>🇺🇸 In English</summary>
 
-Real estate manager in Vinhedo, Brazil, and computer scientist. Since 2016 I have run property and rental management at **Sterzeck Imóveis**, using technology to take repetitive work off the table: automation, integrations and, more recently, AI connectors for the daily work of a real-estate agency.
+Partner and Real Estate Business Manager in Vinhedo, Brazil, and computer scientist. Since 2016 I have run property and rental management at **Sterzeck Imóveis**, using technology to take repetitive work off the table: automation, integrations and, more recently, AI connectors for the daily work of a real-estate agency.
 
 - Rental management, finance and corporate IT at Sterzeck Imóveis
 - Before: Software Quality at IBM (2011–2014) and WMS implementation at SSI Schäfer
-- B.Sc. in Computer Science and MBA in Project Management (FGV)
+- B.Sc. in Computer Science (Universidade Paulista), Technology degree in Real Estate Business Management (Universidade Anhembi Morumbi), specialization in Real Estate Law (Universidade Paulista) and Executive MBA in Project Management (FGV)
+- Certifications: Discovering Bank Account Administration and Overview of Financials in SAP S/4HANA (Record of Achievement), Power BI: Formação Básica, Fing IT Professional and Duolingo English Fluency: Expert (Estimated)
 - Portuguese and English
+- [LinkedIn](https://www.linkedin.com/in/danielsdian)
 
 **MCP connectors for real-estate agencies**, each in its own repository with its own releases, Docker images and `.mcpb` extension. Reads mask personal data (LGPD) before it reaches the model; writes, where they exist, are off by default and always go through preview, confirmation and audit.
 
