@@ -15,16 +15,16 @@ Conectores [MCP](https://modelcontextprotocol.io) que dão ao Claude acesso aos 
 
 | Repositório | O que faz | Selos |
 | :---- | :---- | :---- |
-| [mcp-superlogica-imobiliarias](https://github.com/danielsdian/mcp-superlogica-imobiliarias) | **ERP Superlógica**: contratos, imóveis, cobranças, repasses e financeiro. Também publica o núcleo comum [`@danielsdian/mcp-core`](https://www.npmjs.com/package/@danielsdian/mcp-core) | [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18159/badge)](https://www.bestpractices.dev/projects/18159) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/danielsdian/mcp-superlogica-imobiliarias/badge)](https://scorecard.dev/viewer/?uri=github.com/danielsdian/mcp-superlogica-imobiliarias) |
+| [mcp-superlogica-imobiliarias](https://github.com/danielsdian/mcp-superlogica-imobiliarias) | **ERP Superlógica**: contratos, imóveis, cobranças, repasses e financeiro, com escrita opcional. Também publica o núcleo comum [`@danielsdian/mcp-core`](https://www.npmjs.com/package/@danielsdian/mcp-core) | [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18159/badge)](https://www.bestpractices.dev/projects/18159) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/danielsdian/mcp-superlogica-imobiliarias/badge)](https://scorecard.dev/viewer/?uri=github.com/danielsdian/mcp-superlogica-imobiliarias) |
 | [mcp-whatsapp](https://github.com/danielsdian/mcp-whatsapp) | **WhatsApp**, somente leitura: conversas, buscas, pendências e rascunhos de resposta | [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18575/badge)](https://www.bestpractices.dev/projects/18575) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/danielsdian/mcp-whatsapp/badge)](https://scorecard.dev/viewer/?uri=github.com/danielsdian/mcp-whatsapp) |
-| [mcp-google-contatos](https://github.com/danielsdian/mcp-google-contatos) | **Google Contatos**: busca na agenda e compara com o cadastro do ERP | [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18576/badge)](https://www.bestpractices.dev/projects/18576) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/danielsdian/mcp-google-contatos/badge)](https://scorecard.dev/viewer/?uri=github.com/danielsdian/mcp-google-contatos) |
+| [mcp-google-contatos](https://github.com/danielsdian/mcp-google-contatos) | **Google Contatos**: busca na agenda, compara com o cadastro do ERP e, com a escrita ligada, cria e corrige contatos | [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18576/badge)](https://www.bestpractices.dev/projects/18576) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/danielsdian/mcp-google-contatos/badge)](https://scorecard.dev/viewer/?uri=github.com/danielsdian/mcp-google-contatos) |
 | [mcp-scaza](https://github.com/danielsdian/mcp-scaza) | **Scaza**: débitos e contas de consumo dos imóveis (água, energia, IPTU, condomínio) | [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18577/badge)](https://www.bestpractices.dev/projects/18577) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/danielsdian/mcp-scaza/badge)](https://scorecard.dev/viewer/?uri=github.com/danielsdian/mcp-scaza) |
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
 ### [🌈 ColorfulAndConcise](https://github.com/danielsdian/ColorfulAndConcise)
 
-Suíte de personalização para [AIOStreams](https://github.com/Viren070/AIOStreams) e mpv: formatadores de streams em inglês e PT-BR, ranking de grupos de release em português, filtros rápidos, skins CSS e configurações de mpv com shaders e perfis HDR.
+Suíte de personalização para [AIOStreams](https://github.com/Viren070/AIOStreams) e mpv: formatadores de streams em inglês e PT-BR, ranking de releases em português (grupos, dublado, dual áudio e legendas), lista de regex PT-BR, filtros rápidos, skins CSS e configurações de mpv com shaders e perfis HDR. Os formatadores, as duas skins e o ranking PT-BR estão no [AIOStreams Community](https://community.aiostreams.org/u/sterzeck).
 
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18074/badge)](https://www.bestpractices.dev/projects/18074) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/danielsdian/ColorfulAndConcise/badge)](https://scorecard.dev/viewer/?uri=github.com/danielsdian/ColorfulAndConcise) ![JSON](https://img.shields.io/badge/JSON-000000?logo=json&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white) ![Lua](https://img.shields.io/badge/Lua-2C2D72?logo=lua&logoColor=white) ![mpv](https://img.shields.io/badge/mpv-691F69?logo=mpv&logoColor=white)
 
@@ -37,9 +37,20 @@ Suíte de personalização para [AIOStreams](https://github.com/Viren070/AIOStre
 <details>
 <summary>🇺🇸 In English</summary>
 
-Real estate manager in Vinhedo, Brazil, and computer scientist. Since 2016 I have run property and rental management at **Sterzeck Imóveis**, using automation and AI integrations to take repetitive work off the table. Previously in Software Quality at IBM (2011–2014) and WMS implementation at SSI Schäfer. B.Sc. in Computer Science, MBA in Project Management (FGV).
+Real estate manager in Vinhedo, Brazil, and computer scientist. Since 2016 I have run property and rental management at **Sterzeck Imóveis**, using technology to take repetitive work off the table: automation, integrations and, more recently, AI connectors for the daily work of a real-estate agency.
 
-- **MCP connectors for real-estate agencies:** servers that give Claude LGPD-masked access to the Superlógica ERP ([mcp-superlogica-imobiliarias](https://github.com/danielsdian/mcp-superlogica-imobiliarias)), WhatsApp ([mcp-whatsapp](https://github.com/danielsdian/mcp-whatsapp), read-only), Google Contacts ([mcp-google-contatos](https://github.com/danielsdian/mcp-google-contatos)) and Scaza utility bills ([mcp-scaza](https://github.com/danielsdian/mcp-scaza)), with writes off by default and human-approved.
-- **[ColorfulAndConcise](https://github.com/danielsdian/ColorfulAndConcise):** AIOStreams formatters (EN/PT-BR), Brazilian Portuguese release-group rankings, CSS skins and mpv configs.
+- Rental management, finance and corporate IT at Sterzeck Imóveis
+- Before: Software Quality at IBM (2011–2014) and WMS implementation at SSI Schäfer
+- B.Sc. in Computer Science and MBA in Project Management (FGV)
+- Portuguese and English
+
+**MCP connectors for real-estate agencies**, each in its own repository with its own releases, Docker images and `.mcpb` extension. Reads mask personal data (LGPD) before it reaches the model; writes, where they exist, are off by default and always go through preview, confirmation and audit.
+
+- [mcp-superlogica-imobiliarias](https://github.com/danielsdian/mcp-superlogica-imobiliarias): **Superlógica ERP** (contracts, properties, charges, owner payouts and finance), with optional writes. Also publishes the shared core [`@danielsdian/mcp-core`](https://www.npmjs.com/package/@danielsdian/mcp-core).
+- [mcp-whatsapp](https://github.com/danielsdian/mcp-whatsapp): **WhatsApp**, read-only (conversations, search, unanswered chats and reply drafts).
+- [mcp-google-contatos](https://github.com/danielsdian/mcp-google-contatos): **Google Contacts** (search, comparison with the ERP records and, with writes on, contact creation and fixes).
+- [mcp-scaza](https://github.com/danielsdian/mcp-scaza): **Scaza** (debts and utility bills of rental properties: water, power, property tax, condo fees).
+
+**[ColorfulAndConcise](https://github.com/danielsdian/ColorfulAndConcise):** customization suite for AIOStreams and mpv: stream formatters in English and PT-BR, Portuguese release rankings (groups, dubs, dual audio and subtitles), a PT-BR regex list, quick filters, CSS skins and mpv configs with shaders and HDR profiles. The formatters, both skins and the PT-BR ranking are on the [AIOStreams Community](https://community.aiostreams.org/u/sterzeck).
 
 </details>
