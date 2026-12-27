@@ -1,0 +1,11 @@
+# Mantém as Actions do gráfico 3D atualizadas, já que são fixadas por SHA.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 3
+    commit-message:
+      prefix: "ci"
