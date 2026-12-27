@@ -1,13 +1,13 @@
 # Política de Privacidade do Claude MCP (Google Contatos)
 
-Vigência: [DATA DE PUBLICAÇÃO]
+Vigência: 27 de dezembro de 2026
 
 ## 1. Quem responde pelos dados
 
 Daniel Sterzeck Dian opera esta instância do app, para a própria agenda e para a agenda de
-[RAZÃO SOCIAL DA IMOBILIÁRIA].
+Sterzeck Imóveis Ltda.
 
-Contato para assuntos de privacidade: [E-MAIL DE CONTATO].
+Contato para assuntos de privacidade: <daniel@sterzeckimoveis.com.br>.
 
 ## 2. O que o app é
 
@@ -59,8 +59,8 @@ generalizados.
 ## 7. Retenção e exclusão
 
 A agenda continua no Google e é controlada pelo dono da conta. Os registros técnicos e de
-auditoria são guardados por até [PRAZO]. O histórico das conversas segue as regras da conta
-Claude do operador, que pode apagá-las.
+auditoria são guardados enquanto necessários para segurança e diagnóstico. O histórico das
+conversas segue as regras da conta Claude do operador, que pode apagá-las.
 
 ## 8. Como revogar o acesso
 
