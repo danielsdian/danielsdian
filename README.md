@@ -24,9 +24,15 @@ Conectores [MCP](https://modelcontextprotocol.io) que dão ao Claude acesso aos 
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
+### [🚗 mcp-obd2](https://github.com/danielsdian/mcp-obd2)
+
+Telemetria do carro, somente leitura, por um adaptador OBD-II Bluetooth LE: um app Android coleta e um servidor MCP transforma as viagens em insights. Em desenvolvimento inicial, ainda sem falar com um carro.
+
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18806/badge)](https://www.bestpractices.dev/projects/18806) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/danielsdian/mcp-obd2/badge)](https://scorecard.dev/viewer/?uri=github.com/danielsdian/mcp-obd2) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+
 ### [🌈 ColorfulAndConcise](https://github.com/danielsdian/ColorfulAndConcise)
 
-Suíte de personalização para [AIOStreams](https://github.com/Viren070/AIOStreams) e mpv: formatadores de streams em inglês e PT-BR, ranking de releases em português (grupos, dublado, dual áudio e legendas), lista de regex PT-BR, filtros rápidos, skins CSS e configurações de mpv com shaders e perfis HDR. Os formatadores, as duas skins e o ranking PT-BR estão no [AIOStreams Community](https://community.aiostreams.org/u/sterzeck).
+Suíte de personalização para [AIOStreams](https://github.com/Viren070/AIOStreams) e mpv: formatadores de streams em inglês e PT-BR, ranking de releases em português (grupos, dublado, dual áudio e legendas), lista de regex PT-BR, filtros rápidos, sete skins CSS e configurações de mpv com shaders e perfis HDR. Os formatadores, as skins Netflix e Apple TV e o ranking PT-BR estão no [AIOStreams Community](https://community.aiostreams.org/u/sterzeck).
 
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18074/badge)](https://www.bestpractices.dev/projects/18074) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/danielsdian/ColorfulAndConcise/badge)](https://scorecard.dev/viewer/?uri=github.com/danielsdian/ColorfulAndConcise) ![JSON](https://img.shields.io/badge/JSON-000000?logo=json&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white) ![Lua](https://img.shields.io/badge/Lua-2C2D72?logo=lua&logoColor=white) ![mpv](https://img.shields.io/badge/mpv-691F69?logo=mpv&logoColor=white)
 
@@ -62,6 +68,8 @@ Partner and Real Estate Business Manager in Vinhedo, Brazil, and computer scient
 - [mcp-google-contatos](https://github.com/danielsdian/mcp-google-contatos): **Google Contacts** (search, comparison with the ERP records and, with writes on, contact creation and fixes).
 - [mcp-scaza](https://github.com/danielsdian/mcp-scaza): **Scaza** (debts and utility bills of rental properties: water, power, property tax, condo fees).
 
-**[ColorfulAndConcise](https://github.com/danielsdian/ColorfulAndConcise):** customization suite for AIOStreams and mpv: stream formatters in English and PT-BR, Portuguese release rankings (groups, dubs, dual audio and subtitles), a PT-BR regex list, quick filters, CSS skins and mpv configs with shaders and HDR profiles. The formatters, both skins and the PT-BR ranking are on the [AIOStreams Community](https://community.aiostreams.org/u/sterzeck).
+**[mcp-obd2](https://github.com/danielsdian/mcp-obd2):** read-only car telemetry over a Bluetooth LE OBD-II adapter: an Android app collects and an MCP server turns trips into insights. Early development, nothing talks to a car yet.
+
+**[ColorfulAndConcise](https://github.com/danielsdian/ColorfulAndConcise):** customization suite for AIOStreams and mpv: stream formatters in English and PT-BR, Portuguese release rankings (groups, dubs, dual audio and subtitles), a PT-BR regex list, quick filters, seven CSS skins and mpv configs with shaders and HDR profiles. The formatters, the Netflix and Apple TV skins and the PT-BR ranking are on the [AIOStreams Community](https://community.aiostreams.org/u/sterzeck).
 
 </details>
