@@ -81,8 +81,8 @@ O uso e a transferência das informações recebidas das APIs do Google seguem a
 [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy),
 inclusive os requisitos de uso limitado (Limited Use).
 
-*The use of information received from Google APIs will adhere to the Google API Services User
-Data Policy, including the Limited Use requirements.*
+*The use and transfer to any other app of information received from Google APIs will adhere to
+the Google API Services User Data Policy, including the Limited Use requirements.*
 
 ## 11. Alterações
 
