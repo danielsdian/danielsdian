@@ -5,7 +5,7 @@ Vigência: [DATA DE PUBLICAÇÃO]
 ## 1. Quem responde pelos dados
 
 Daniel Sterzeck Dian opera esta instância do app, para a própria agenda e para a agenda de
-[RAZÃO SOCIAL DA IMOBILIÁRIA], CNPJ [CNPJ].
+[RAZÃO SOCIAL DA IMOBILIÁRIA].
 
 Contato para assuntos de privacidade: [E-MAIL DE CONTATO].
 
