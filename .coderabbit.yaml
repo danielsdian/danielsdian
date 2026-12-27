@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+# Revisão de PRs por IA (CodeRabbit). É consultiva: não aprova nem bloqueia merge.
+
+language: en-US
+
+chat:
+  allow_non_org_members: false
+
+reviews:
+  profile: chill
+  in_progress_fortune: false
+  suggested_reviewers: false
+  auto_review:
+    # PRs ficam em rascunho até a assinatura: revisar antes evita assinar de novo.
+    drafts: true
+    ignore_usernames:
+      - "dependabot[bot]"
+  # Desligado: commits do bot não levam o sign-off (DCO) do mantenedor.
+  finishing_touches:
+    autofix:
+      enabled: false
+    unit_tests:
+      enabled: false
+    fix_ci:
+      enabled: false
+    resolve_merge_conflict:
+      enabled: false
+  path_instructions:
+    - path: "README.md"
+      instructions: |
+        Página pública de perfil. Aponte link quebrado, diferença entre as partes em português e em
+        inglês e qualquer dado pessoal sensível (telefone, endereço, e-mail, documento).
+    - path: ".github/workflows/**"
+      instructions: |
+        Todo uses: é fixado no SHA completo do commit, com a versão em comentário, salvo exceção
+        já anotada no próprio arquivo com o motivo. permissions mínimas, persist-credentials: false
+        nos checkouts, instalação pelo lockfile, sem entrada não confiável interpolada em run: e
+        sem [skip ci].
